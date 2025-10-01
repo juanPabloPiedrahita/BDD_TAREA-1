@@ -1,0 +1,6 @@
+#Ignorar la carpeta clase #11
+clase#11/
+
+#Ignorar el docker compose para postgres + pgadmin
+docker-compose.yml
+
